@@ -30,7 +30,7 @@ Options:
 
 The integration token is read from NOTION_TOKEN, or from a .env file in the
 current folder. Exit codes: 0 ok, 1 failed, 2 finished with errors.
-https://github.com/saekoto/pagesafe`;
+https://github.com/sopika2/pagesafe`;
 
 async function main() {
   const { values, positionals } = parseArgs({
