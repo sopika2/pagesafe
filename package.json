@@ -1,6 +1,6 @@
 {
   "name": "pagesafe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Back up a Notion workspace to Markdown, CSV and JSON, and restore pages you deleted.",
   "type": "module",
   "bin": {
