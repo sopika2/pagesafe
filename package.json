@@ -1,0 +1,37 @@
+{
+  "name": "pagesafe",
+  "version": "0.1.0",
+  "description": "Back up a Notion workspace to Markdown, CSV and JSON, and restore pages you deleted.",
+  "type": "module",
+  "bin": {
+    "pagesafe": "bin/pagesafe.js"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "notion",
+    "backup",
+    "export",
+    "markdown",
+    "restore"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saekoto/pagesafe.git"
+  },
+  "homepage": "https://pagesafe.app",
+  "license": "MIT",
+  "author": "Saekoto",
+  "dependencies": {
+    "@notionhq/client": "2.3.0",
+    "notion-to-md": "3.1.10"
+  }
+}
